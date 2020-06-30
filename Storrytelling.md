@@ -1,5 +1,0 @@
-## Ausgangssituation
-
-
-
-## Lösungsszenario
